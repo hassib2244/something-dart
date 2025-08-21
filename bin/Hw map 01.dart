@@ -9,7 +9,7 @@ void main() {
   student['age'] = 21;
   student['grade'] = 'A+';
 
-  student['school'] = 'Greenwood High';
+  student['school'] = 'Greenwood High School';
   for (var entry in student.entries) {
     print('${entry.key}: ${entry.value}');
   }
